@@ -7,23 +7,23 @@ Given a GameraXML file containing one or many glyphs, separates their appendages
 
 The sequence of this automated process is as follows:
 
-  1. Image Rotation
+  1. Image Rotation  
     * *The input image is copied and rotated clockwise by a given angle*
 
 
-  2. Diagonal Projection
+  2. Diagonal Projection  
     * *For each row in the y dimension and column in the x dimension, the number of black pixels present are returned as 1-D arrays*
 
 
-  3. Slice Discovery
+  3. Slice Discovery  
     * *Local minima in each projection correlate to ideal candidates for slices. These extrema are then processed and ranked based on the user's settings.*
 
 
-  4. Splitting
+  4. Splitting  
     * *The best slice is rotated back onto the original image and the diagonal cut is made*
 
 
-  5. Recursion
+  5. Recursion  
     * *Steps 1-4 are recursively run on each resulting connected component until no more slices can be found*
 
 ### Inputs
