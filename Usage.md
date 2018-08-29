@@ -50,7 +50,7 @@ Any glyph whose width `ncols` or height `nrows` is less than this value are simp
 | Integer | 0 | 2000 | 0 |
 
 **Maximum Recursive Cuts** - *The maximum number of cuts a glyph can undergo*  
-It's important to distinguish that this does not determine the number of cuts that will be applied to each input glyph. If no slices are found, the image is returned unprocessed.
+If no slice candidates are found, the image is returned uncut.
 
 |  Type   | Min | Max | Default |
 |:-------:|:---:|:---:|:-------:|
